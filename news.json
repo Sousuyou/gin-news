@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:16:03.204201+00:00",
+ "updated": "2026-12-29T06:50:04.373736+00:00",
  "categories": {
   "overseas": [
    {
@@ -120,13 +120,6 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeHo0cDVtT0NEV3dhV09fRjJESGFhdHFqQW8wd3habjJTVU1ESmF2Z1ZqLWRNT2p5WWp4Ul9aVVN5dS1TUFg2cksyNmlobS1OQm9MYlJtalY2OFdvQ21KdFl1SkZSV2k0QmhtNDZLeGpSMlZxUEsxVzJpV01sTEJyWmxzWTNZZDhqbFFBSGM5dGI1cnF4R2FPbHUwSlBENDNDR1FTdkk0b2NIdw?oc=5",
     "source": "Prestige Online Singapore",
     "date": "2026-08-24T07:00:00+00:00"
-   },
-   {
-    "title": "フォー・ピラーズ、「フラット・ホワイトに対するイブニング・アンサー」を開始",
-    "originalTitle": "Four Pillars to launch “evening’s answer to a flat white”",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ0s0VXI0NkJZZDE0cXZsZ0sxYW93ekotRHdDR01pbzJjQ2ZZcHZlRTZCbm0xSDVaNGtMYzZmRWxrVVNWSDFuSHVqcmdWQWlDSGF2dnBmbWtwRjhfQmltbmNZcTY5NDcyeXl0ZlpjRnBONmpLaVVSRWQ1aHlQWHBncGhRSWpiRGtMSUtyLS1iMkk?oc=5",
-    "source": "BeanScene",
-    "date": "2026-08-10T07:00:00+00:00"
    },
    {
     "title": "今ではほとんど目にすることのない、忘れ去られたオールドスクールなジンカクテル 10 選",
@@ -458,6 +451,13 @@
     "date": "2023-09-12T07:00:00+00:00"
    },
    {
+    "title": "ブラッド・ピット、トップ蒸留所を新ジン発売に起用",
+    "originalTitle": "Brad Pitt Taps Top Distiller For New Gin Launch",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWLU1KNlVWeWozSHNzTW1FOHhiOWtMSl9iM3U3aHU5RERJazdkMndOZjhsVGRwQnp6NFBPNnpPMURXa2xZRTlhZmE3aFNtRlpZUmo4TzVNcC1IdVJYZUdVZ0d1RVNtbUQtMXk4?oc=5",
+    "source": "VinePair",
+    "date": "2023-05-09T07:00:00+00:00"
+   },
+   {
     "title": "ジン愛好家のためのアイリッシュ ジン ガイド",
     "originalTitle": "The Gin Lover’s Guide to Irish Gin",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPODU0RXFpd3FBOF9heTFWUTRLUzJyM3VPSzFpaFBFRVRKWFRyeVhkcVBrS2lzdnNZak5EVERuajhfRkFmdnVPTUtOSVI3OWhhZTNQZ012NzhicXdHckQ3NzR4aGx4bHNQWDBpX3BiZ1R2ZDJINUoycVlVdGJyYUgyTnlmdmpzUQ?oc=5",
@@ -502,11 +502,25 @@
   ],
   "japan": [
    {
+    "title": "サントリー、クラフトジン「ROKU〈六〉」から桜香る「SAKURA BLOOM EDITION」を発売",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vRVlHQlN5T1pxVTVTMGFGaDBkVzAyM2lCRElSakpYaFBfOV9BRTFSZjJRNWsyUkNUbjQxREt4eG56YnBCdVQwNHRSUnhZcGdUVk1uWHBvUm12SFZxQnBJQkFSRVlDUGVaakE?oc=5",
+    "source": "グルメ Watch",
+    "date": "2026-12-29T02:00:00+00:00"
+   },
+   {
     "title": "ワイン、日本酒、クラフトジン。年末年始を彩る、3本の美酒を厳選（T JAPAN web）",
     "originalTitle": null,
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Mb1k5SDhfTHZzUmNjZDZmZWd3dFJaTU52dkVTOGRZT2NDY195YWZRTjFSeFBUbDYwaFRpQS1RYkpLajhieXVYWTBXZG0yU1dNMGVZZUxycWtvQUZVSWw4dzg3ZFR4ZTQ2a2FXMmo5SlJZLTVMUnZEem9LZk11dU0?oc=5",
     "source": "Yahoo!ニュース",
     "date": "2026-12-27T11:00:53+00:00"
+   },
+   {
+    "title": "島根県・隠岐のAMA Whiskey&Co.、6月13日にウイスキー／ジン蒸留所「Distillery Drift Mark」をグランドオープン。隠岐諸島から世界への挑戦が始まります。",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXV1RSWGxNQWpjN0RrN25SdzVsNjJNdFBDa29aNUZqSi1oSjc1R25QcFJXNkFqR2YzWTYyODI3a01GcDVwLWo3ajJtR1VrUFU0R3c?oc=5",
+    "source": "山陽新聞",
+    "date": "2026-12-26T11:05:03+00:00"
    },
    {
     "title": "桜の華やかな香りのクラフトジン「ROKU〈六〉SAKURA BLOOM EDITION」／サントリー",
@@ -525,8 +539,8 @@
    {
     "title": "【日本入荷100本が完売】オーストラリア発のクラフトジン「ピンクオンピンクジン2026」Granddad Jack’sの年に一度の限定ジンが販売終了",
     "originalTitle": null,
-    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBiTkR0X3RSYTlYaHpDV0lyeG1wOHc2NjFZbTJvYnFXdVZPekxjNDVfalZzYmRpbzZZR0RIbk03NG95Zw?oc=5",
-    "source": "PR EDGE",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjV3E5N3BkWV85ZFlQM1p4aGlTMWcwcmxhdGkwRDZjeEpPM3FYaHJpX3hzNEptT25jSG5KamRBSW44ckNsV2JrQ0JXaUNkdmk3RDZrYTh6elZfdjY4elFuQmppZDhsd1FSV3RB?oc=5",
+    "source": "PR TIMES",
     "date": "2026-12-25T02:40:01+00:00"
    },
    {
@@ -535,13 +549,6 @@
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zbENNcjRzSHYtNGczbTdvYXQ4Z0wteW5tMzhKX0FlZm9hZlNpel81bWhGdW9LSUNLRVpSeW1SbFlNanhtRDExM0NZaTg0UVR1OVVKNHhGWE9ULTRfU3docU9VdmRJWnV3RjN0VGV3ZU1TUElralA0VHp1aw?oc=5",
     "source": "産経ニュース",
     "date": "2026-12-25T02:40:00+00:00"
-   },
-   {
-    "title": "白馬のボタニカルを活用したクラフトジン「HAKUBA GIN」、12月24日（木）より第二弾を500本限定発売",
-    "originalTitle": null,
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pZ2RIMzM3ZEVDWWJldHAyc3NGVmpyLUJ4c1JVZG1Sai1yQ0w4ZHlXb1ZuNE5QVnRObU93Mm90YmpzM1l4TTk3OWpOZzhxTnd6OFZ2MmhTU2REMDh2SkNsNGNBYlBTNXFBOW5R?oc=5",
-    "source": "PR TIMES",
-    "date": "2026-12-24T06:00:02+00:00"
    },
    {
     "title": "サントリージャパニーズクラフトジン「ＲＯＫＵ〈六〉ＳＡＫＵＲＡ ＢＬＯＯＭ ＥＤＩＴＩＯＮ」数量限定新発売",
@@ -607,18 +614,18 @@
     "date": "2026-12-08T08:00:00+00:00"
    },
    {
+    "title": "山梨発のクラフトジン『AMRTA（アムリタ）』 年末年始のギフトセットを期間限定で販売開始！",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOUXlZdlBlNjNsZTBYZDd1VmZJWm5na2lYOUxIaVRuRGc0WEl1c1U1WXJ5RzhKSXdjYUdOXzBwYkQ4Y292UW16R3JTaUlvLV9jd3lIQkJldWFwNmpGS3dCNlROLUdlNnpQTFFv?oc=5",
+    "source": "PR TIMES",
+    "date": "2026-12-07T08:00:00+00:00"
+   },
+   {
     "title": "クラフトジンの、冬の新しい楽しみ方を。国内のクラフトジン蒸溜所・メーカー21社が連携した「ジン、お湯割りで」プロジェクト、記者発表会・試飲会を開催 | 株式会社五島つばき蒸溜所のプレスリリース",
     "originalTitle": null,
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwZ1ZBN2FzcHUwMFF6YjZIRU9wUkdBSmNiUjJYdkNXejFodXJBT3NWcTFHWmQ4Z1p6eGJtaDZiWGp1Rk0td0hhOG13TGV0SVVWa2FQcFlGN3JyOXBjUEF0NVl2Q2dHYXR0Z2lr?oc=5",
     "source": "PR TIMES",
     "date": "2026-12-02T08:00:00+00:00"
-   },
-   {
-    "title": "IWSC銅賞・ISC銀賞受賞のクラフトジン「OZEKI CRAFT GIN #001」新たに300mlを数量限定で発売",
-    "originalTitle": null,
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tR1JUck9iRkFKcDFUaHdVbS05akdlSnBfRU5tWS1GUnE1ZS1Eb0xPVXFuQ2JIVWlGcXl2ZWJMVWJEZ2NrSXNuaFJfeTRsVDlRSkVfWVZSN2x4WUVCQlEyd2xqaG16ODlZUWFn?oc=5",
-    "source": "PR TIMES",
-    "date": "2026-12-01T08:00:00+00:00"
    },
    {
     "title": "【数量限定】和歌山の天然記念物ヒダリマキガヤを使用したクラフトジン「古睦-KOBOKU-」1/19発売",
@@ -628,11 +635,18 @@
     "date": "2026-12-01T08:00:00+00:00"
    },
    {
-    "title": "「キリンでは作れない」と言われたクラフトジン 5年で売り上げ10倍",
+    "title": "野沢温泉蒸留所、世界最高峰の酒類品評会「IWSC 2026」で「IWSC 2026 International Gin Producer Trophy」を受賞",
     "originalTitle": null,
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zTXJuck0wYVRaMjYxajI4M0VmLXpDWWVCY2lrc0dnZjJhZlYxMFFVQnJFME8yUXdGTkdmUmF2VEtIY3RreExreW5oRWg2cEJPT0pVRmIweHpTWEtpQWdQT0dXSUpMQQ?oc=5",
-    "source": "日経クロストレンド",
-    "date": "2026-11-13T08:00:00+00:00"
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Sak9CLTBnZlBROUdFTjBUelUwNWNCV2Fic3p0Z2VkVzJSbG5CUzIwazg1ZzZWTVlndnFJRjJYZjFCNzNLZ0dwQjRnWXM1bmtucGM2ZGpCQ0Z1YWxROEtQTGsyaTUtYVNjdVFn?oc=5",
+    "source": "PR TIMES",
+    "date": "2026-11-30T08:00:00+00:00"
+   },
+   {
+    "title": "全国20の蒸溜所が名古屋・栄に集結！クラフトジンの祭典「ジャパンクラフトスピリッツホリデイ2026」11月29日（日）開催",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BNlhFVUlORXNQNjE0T3hJNG9DNDZmLTdkZXo0YkdfWVBsc1V5X1ZwanB3cTRDOWYtcmo1ZkpCTjgyRll0QUhTYkFWQi1KVUEwaTFWeWxFZi1TYXEyb2xZRENKNGVxMmY1alU0?oc=5",
+    "source": "PR TIMES",
+    "date": "2026-11-10T08:00:00+00:00"
    },
    {
     "title": "国内のクラフトジン蒸溜所・メーカー21社が連携し「ジンのお湯割り」の魅力を提案する「ジン、お湯割りで」プロジェクト12月1日（火）より参加各社が順次発信開始",
@@ -663,18 +677,18 @@
     "date": "2026-09-14T07:00:00+00:00"
    },
    {
-    "title": "サントリージャパニーズクラフトジン ROKU 六＜プレミアムジンソーダ＞（サントリー）2026年10月6日発売",
-    "originalTitle": null,
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGQ0lxaXhvVWdKLUN5OUhZb2twd1lwdF9QdWw0dlB0MGw1Uk5tRXhNR0NldzA3NndZcFgtWEVKVXJQQ0VVamlCRS02Q1BUZ2F6VkIxZ0EyZTNBNlkxM2c4?oc=5",
-    "source": "日本食糧新聞・電子版",
-    "date": "2026-09-10T22:50:07+00:00"
-   },
-   {
     "title": "ぶどうの森、クラフトジンの新作販売 耕作放棄地で栽培のバラ活用",
     "originalTitle": null,
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13SDdCamp4SHoyWWJHZkxfNUExanZ6cGNWaFZxYWdMeXdZcG02UGlPUndacVVaRm1oS1J3eXZmOWJPaGkzTE14eEVUSHFaRXdFM2RiT05IWXFGUjg2YTRObVEzSVl6aWFVMWEwdg?oc=5",
     "source": "日本経済新聞",
     "date": "2026-09-03T07:00:00+00:00"
+   },
+   {
+    "title": "クラフトジン「ＳＡＮＫＡ」 アジア最大級コンペ洋酒部門で最高金賞 久保田市長に報告",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5TQTZ4dnlkeHU2Nlk0UTllUmE1UkFoNWQxWEU3b0pERFdheWRyUmFiazR3NFlIR0I2R3IxTE40VzlNcHNMdjU5WjV3?oc=5",
+    "source": "上越タイムス社",
+    "date": "2026-08-30T07:00:00+00:00"
    },
    {
     "title": "【新商品】コラボレーションジン「HOLON × Antonic MEDITATION DRY GIN」を2026年8月31日発売",
@@ -705,11 +719,53 @@
     "date": "2026-07-21T07:00:00+00:00"
    },
    {
+    "title": "世界的酒類コンペティション「サンフランシスコ・ワールド・スピリッツ・コンペティション（SFWSC)2026」ジャパニーズ・ジン「和美人 The Forest」、「和美人」が「最優秀金賞」を受賞",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BTDFLanJrZGVFUG5RclFER1BMZ0ZITXZhSDQ3S01hdFhQMHM5LWF0QzRMODluZjN5VWVucjJ4VzdXcFVCQldsUVhMamZnVndGV09ZNlpHemtFb3FVS0pIbGw3T0lqRHRmaC1z?oc=5",
+    "source": "PR TIMES",
+    "date": "2026-06-29T07:00:00+00:00"
+   },
+   {
+    "title": "十勝平野蒸溜所のクラフトジンが最高金賞 アジア最大級の蒸留酒品評会 TWSC 2026",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IdUMweEpfSGlHeHM2enFpX0dncGlWNzBSSlJqdHpSRmI1TWZJRGtTX3lUNV9wUjRWV1VJc0pET1JtcHJyUlNHUmtKNDlPbWtlR01GdDI2RUxBdw?oc=5",
+    "source": "北海道新聞デジタル",
+    "date": "2026-06-23T07:00:00+00:00"
+   },
+   {
     "title": "新商品「THE HERBALIST YASO GIN FRESH」発売のお知らせ | 株式会社越後薬草のプレスリリース",
     "originalTitle": null,
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zYkhfWFk1U1AzaU54Mk1aMWExdlFXdUQ0c09EX0RReFY4dTNVZ01jYXhOV256b1BiTTZZUDJ0cURVX1JBRXo5Nlh3aklBSW9PZ1BJYnhJYnRkekwwWTVuZDItbjhoMVZrSGhv?oc=5",
     "source": "PR TIMES",
     "date": "2026-06-17T07:00:00+00:00"
+   },
+   {
+    "title": "主原料に県産の「クロモジ」 秋田の山の恵みを生かした「クラフトジン岑」発売 国内最大級の品評会では金賞を受賞 秋田・潟上市",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQTNrTklKYXNvZzR2b1BYUTlta2hxSTlpWWVEYXNkZkFCNHF1dVF4S0lPSDRiT1J6WFFGRDhGZUVwSy1SM1l6bGVhaTJuYWhSRThITkphT1JpY0dpRlJVVFlMY3Jxamk2WHpmQkFhVkJmTFkwbHdfeW5UZFN6UHZjaU5nZ0J1THM?oc=5",
+    "source": "日テレNEWS NNN",
+    "date": "2026-06-16T07:00:00+00:00"
+   },
+   {
+    "title": "小城蒸溜所のクラフトジン「OGIGINSOW DARK」が最高金賞 アジア最大の品評会で 地元素材生かし樽で熟成",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ROC1UYVAwbF9JOUJlOWdPWnJ0Z3FOMlZhMmZvMHJwVnVBN0ExOU5wZmpSakFaOHVuejlsNzVuT2ZlYWRCaVo5Vjg5ZXdJWTdqbXNnS1RB?oc=5",
+    "source": "佐賀新聞",
+    "date": "2026-06-10T07:00:00+00:00"
+   },
+   {
+    "title": "ウイスキー＆スピリッツコンペ 川内のクラフトジンが金賞受賞",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sUEliMGVXb3pndnU5ZEZHZ0hYV0pQa01xWG5yd0VSeHUtbFc1NHp1UlFIUFZSWUJVVGtwWDBhejZrUUVHYTZEQnhlT2RESTg?oc=5",
+    "source": "福島民報デジタル",
+    "date": "2026-06-02T07:00:00+00:00"
+   },
+   {
+    "title": "2026年度『Kura Master』にて、「本格焼酎 逢初」「Japanese craft Gin MASAHARU」が金賞を受賞",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95YlN2bGV0eDBfWEdscWdtcUEtNTZmVVJYOFBHWlUyTHJQNHl0Ny1PUnhpX05zUE16R01MWHhFZnp0NEx1dnR3V3NVSGxNMUxOd0ZsYlcwUFhQeU9FSndVdFkwQWx6ZDRnOFlV?oc=5",
+    "source": "PR TIMES",
+    "date": "2026-05-27T07:00:00+00:00"
    },
    {
     "title": "新発売！八朔の鮮烈な美味しさがあふれる『クラフトジン瀬戸内 八朔(はっさく)』6/1 (月)より数量限定で登場【セトウチディスティラリー】 | 株式会社三宅本店のプレスリリース",
@@ -733,6 +789,55 @@
     "date": "2026-05-22T07:00:00+00:00"
    },
    {
+    "title": "糸魚川の杉から生まれたクラフトジン「SANKA」がアジア最大級の品評会で最高金賞を受賞",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBneDJub083YUttcERKa1dEZXRya1FZdEJyRmJnRXdjNmk0VFE4eFQ1cU5zUHdfQXcyYThhajFxd2RvOHpn?oc=5",
+    "source": "にいがた経済新聞",
+    "date": "2026-05-19T07:00:00+00:00"
+   },
+   {
+    "title": "朝日酒造の「KUBOTA GIN」3商品、TWSC2026で金賞と銀賞を獲得 里山の自然を表現したジン",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8tTTg4UGgyWTJJbERhOUo3NmZGMVpxYW51V05jenBGdV9wZ0Q2ZjJtdm5VMTQyTUNqOUluYnlxV2lCX25K?oc=5",
+    "source": "にいがた経済新聞",
+    "date": "2026-05-16T07:00:00+00:00"
+   },
+   {
+    "title": "TWSC2026「のとジン氣」が金賞 ＆「CHA-CHA-CHA」が銀賞を受賞",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3M1JSczVHZzlrVFRONGhGSE9FcTZVaUN6QTRmYk9vRjg4OTBQbG01VW1SLURrXzdCOU5vVy1udGN0NEt6c0Jja2hpZlVtLUZrdzJrc190UElQbVV1a29sdWZ2clptUG9UcFE?oc=5",
+    "source": "PR TIMES",
+    "date": "2026-05-15T07:00:00+00:00"
+   },
+   {
+    "title": "「ohoro GIN」シリーズ、TWSC 2026 で金賞2賞 ニセコの素材を活かしたクラフトジンが評価",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sTGdDLVFneG1GYm11bk5keFFXd2ZZcUVzTjBHVWJwX015M1VoOTJZbUtJTkp4Um16ZWdHZlV3eHlUcDYxOVVHaWthTnRIaDlqcHBJSlEzUDVBQmJCOEZINk1yRFQ3SGxDVEZr?oc=5",
+    "source": "PR TIMES",
+    "date": "2026-05-15T07:00:00+00:00"
+   },
+   {
+    "title": "白鶴酒造が手がける、神戸を感じるクラフトジン2種が「東京ウイスキー＆スピリッツコンペティション2026」洋酒部門で金賞受賞",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oYjR2RUhzOGlDeE9SVDJMM2pVRFhld3pudVVpUkpHU0NxMi01SFYwQW9LSHFaMEFIN2xWb3ZuOEtxZ1JtcGpBT3FtelBfWUhuOElwNWZSLU5YdWtXVkNLUzluNUJETmg1SkhV?oc=5",
+    "source": "PR TIMES",
+    "date": "2026-05-15T07:00:00+00:00"
+   },
+   {
+    "title": "ニセコ発クラフトジン『ohoro GIN』 ロンドン国際コンペで金賞2冠を含む3賞受賞 | 株式会社ニセコ蒸溜所のプレスリリース",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EYVM5OVc2MlU0NjJHLTcyaDc5TGE3alFMenhDcHNTZWZ2Qm1rdndwTkFrVkpqMVRmaGp4UldGSjRKSHNuakZDZXdFYmxOXzhES1ppVkg5YUl6YjYweDlXVE9xTkhPc25pelRR?oc=5",
+    "source": "PR TIMES",
+    "date": "2026-05-01T07:00:00+00:00"
+   },
+   {
+    "title": "【金賞2冠】「ohoro GIN」がロンドンの国際コンペで3賞受賞、八海醸造のグループ会社が手がけるジン",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1Fbk5yOUlDSFhmVWEyb3NiYUVIMnF6d0JvTENlM2RuX3lkMkxfR3dsbzJkeXdQZkhqNHNTZERYenlSWS16?oc=5",
+    "source": "にいがた経済新聞",
+    "date": "2026-05-01T07:00:00+00:00"
+   },
+   {
     "title": "【新蒸留研究所 × Antonic】コラボレーションジン「大切な人と大切な記憶に寄り添う香りに関する探究 -Red letter day-」を2026年5月7日発売",
     "originalTitle": null,
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMa2NoUGlhN0ktN3BEeThvRkFReVU4akRDVVRyYWh0Vk9fWWJxazhIaXFCX3NaTlhIbzhiMWFqMGxKeDdycWprRXlWcGE0c3VYWFJMNm1IZHhqX2hKZEFwWG5ySGt1WmExclNV?oc=5",
@@ -740,9 +845,16 @@
     "date": "2026-04-28T07:00:00+00:00"
    },
    {
+    "title": "2026年 ジンの新作時計を一挙紹介！",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pamFyclEzQ1N0UV9hcm04NXZhcTR2R20xUEExcXpBTkxBOXdFbm03N3YzcHJmcTM3aU9RWEx1Yk1ub0lMTW9yQWtaNkpjRmN3d2JoY29B?oc=5",
+    "source": "クロノス日本版",
+    "date": "2026-04-22T07:00:00+00:00"
+   },
+   {
     "title": "【新商品】福島から届く春の香り。希少な「梅の花」をボタニカルに使用したクラフトジン「naturadistill 梅花蜜柑蒸溜酒」が4/15(水)に数量限定発売！",
     "originalTitle": null,
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTY1V0WEp1cDQ1OWxpT0wzN0p6MFBFUGZyUFpUQjRRSGgxVWZsWlZJa216ZHBJSkFBUWJtd2pveWUxOGV5V0R1c3pxZzI1WmVQNFVTOGgyU0p3LXJTelZSUTFNdVZDLTRndXc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hUnJIekVaR1BfTDlFdWhJclJ2M0Y2N3hsa1A1ODdfXzZiUkNoR0ExdmNBZ0lMMWs0TnIzeVE4ZERDWTM3M09SR2pEMV9Za0FhTUxsbFUxSmw0MEFYaFRnUE9vNFB2dmQ1Y01r?oc=5",
     "source": "PR TIMES",
     "date": "2026-03-31T07:00:00+00:00"
    },
@@ -759,6 +871,13 @@
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01a0R3YTY0TDgtdXZvN3QtNkR4UE9YdmppV0YtLTU4ZDAwSGs3SU5lc3c3NlVEWW5oVGpibFRuZ1laWHdrRm1rM3pwdEg5ZGR1QzFIM29HMVR0dkNvaVY1UlNSZjdFcEhhaHEw?oc=5",
     "source": "PR TIMES",
     "date": "2026-03-31T07:00:00+00:00"
+   },
+   {
+    "title": "島から生まれたクラフトジン「長崎県特産品新作展」で最優秀賞・県知事賞をW受賞！― 壱岐の蔵酒造",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wSXBJUTdNU0FhU2NrUV9RQ085ZWE0dm9peXlLMG0tZ3RpeDF1TGJaNzhLdkdCLXl6ZTNPcVp6TDk4SnE1NXN5cktuaXB3WHoyYUNYVEdOU1R2TVJIQnRJMGNFMlBjcmlQQWc?oc=5",
+    "source": "PR TIMES",
+    "date": "2026-03-30T07:00:00+00:00"
    },
    {
     "title": "14種の“もったいない素材”とのご縁から生まれたジン『LAST EN -縁-』、新発売 | エシカル・スピリッツ株式会社のプレスリリース",
@@ -787,13 +906,6 @@
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oQ0NjNmFMa0ZqVUZfd2JiZmc5UFFxM3lTMkM1OXY1UF9tT09jX0pJTHZUVXdjRi00bmhEVmw2MWl0Qmg0bThLbndEN3VxaXRhd3ZFV0QwTGRHdGdVd3o0eHdhcTVPVUZaQ1pB?oc=5",
     "source": "PR TIMES",
     "date": "2023-11-14T08:00:00+00:00"
-   },
-   {
-    "title": "島根県・隠岐のAMA Whiskey&Co.、6月13日にウイスキー／ジン蒸留所「Distillery Drift Mark」をグランドオープン。隠岐諸島から世界への挑戦が始まります。",
-    "originalTitle": null,
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXV1RSWGxNQWpjN0RrN25SdzVsNjJNdFBDa29aNUZqSi1oSjc1R25QcFJXNkFqR2YzWTYyODI3a01GcDVwLWo3ajJtR1VrUFU0R3c?oc=5",
-    "source": "山陽新聞",
-    "date": "1970-01-01T00:00:00+00:00"
    }
   ],
   "newdistillery": [
@@ -821,9 +933,9 @@
    {
     "title": "新しいジン蒸留所カフェが今週末スタウアブリッジガラス博物館にオープン予定",
     "originalTitle": "New gin distillery café set to open at Stourbridge Glass Museum this weekend",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OYkNLeUNOcldnOFFmcEhDVmRaaGdvUHV4b29sdVVGZ3l2cDZobDFhMGpqYnVWVlJYRTRSczFZaTlFdXQ3UGNnVXBfdEdYazJZSndpbko0QkxUYUdvX00zSTUwSjJmN1U5MndEWUs0U2N4SWFPWE93?oc=5",
-    "source": "Yahoo News UK",
-    "date": "2026-12-02T08:00:00+00:00"
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc2loM2NBSEtSR1BmaHRsMkNlc1V2TW9aNExTTU9oN0FqVzVXMTZPSlV5d1o5QkRUWVRMTnd1OENnTmNxREZ2NzRId2FFLUh5UzU5M0RRWkJRcUtZS1QxUXk0QWozX1ZlVXFjZkFKMHR2RFRqTTQtLVdmR3hlQ1ktR3l6aGN3WnJrbXN3Z0NmLXVyQQ?oc=5",
+    "source": "Stourbridge News",
+    "date": "2026-12-03T08:00:00+00:00"
    },
    {
     "title": "ドラムシャンボ・ガンパウダー・アイリッシュ・ジンのオーナーがインドに蒸留所を開設",
@@ -1010,11 +1122,11 @@
     "date": "2026-12-11T08:00:00+00:00"
    },
    {
-    "title": "日本三大火祭り「道祖神祭り」の文化を一杯に。野沢温泉蒸留所の限定ジン「DOSO GIN」がふるさと納税返礼品に",
+    "title": "【数量限定】日本の玄米茶にインスピレーションを受けて誕生した特別なジン「ディスティレリ・ド・パリ サンク オトンヌ」新発売！",
     "originalTitle": null,
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3cklPZDZUVWUxVWNaaWhQUm04d1BDdXQzcEJyY0xORFpCSnJVOXVpTmFMbEpRdi1fRXVwNXU2RTlLSFVLeHpNbkdNWGJJcDdwU0RpdVE5N2ZqNzM2M0tfandwLU1lUlQ0Y1k4?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DSkh4MXh2YXhTOVpGa0Y4c3VMMWxpRF9SYnZkNHczZ3J3YVhlUWd4YlVfU2VwajZBM3BjaUVwWHNWXzBtSFgycWx3MFlWMnVnNWhTQkh1V0oxeWNtREZIMGVkdGJwQ3hRZF8w?oc=5",
     "source": "PR TIMES",
-    "date": "2026-12-04T08:00:00+00:00"
+    "date": "2026-12-03T08:00:00+00:00"
    },
    {
     "title": "Rokuジャパニーズジンは限定版納涼茶表現の「Alive By The River」です",
@@ -1024,11 +1136,11 @@
     "date": "2026-12-02T10:39:30+00:00"
    },
    {
-    "title": "富士白蒸留所、ヒダリマキガヤを使ったジンを数量限定で発売へ",
+    "title": "クラフトジンの、冬の新しい楽しみ方を。国内のクラフトジン蒸溜所・メーカー21社が連携した「ジン、お湯割りで」プロジェクト、記者発表会・試飲会を開催",
     "originalTitle": null,
-    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tUlJpRkpqa3Zvb2NjSEZBNHZNVnFkSTludkZsUlctX0ZDblJxT2xvTFpaaWp1UlBRTUZILWZ4Z2h3eElTQXp3?oc=5",
-    "source": "Dellows News",
-    "date": "2026-12-01T09:14:44+00:00"
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sQkptcTBEREZaWFFCOWs5V1hvaExrOWR2bEF4RV9tdXQyOHpINXE0VnFGdlNyVjVPVjI1akJfZ2xfWmNqU2p0NTREbzI1ZktMdDdFZHJ3?oc=5",
+    "source": "西日本新聞me",
+    "date": "2026-12-02T08:00:00+00:00"
    },
    {
     "title": "「当然のこと」：フォー・ピラーズがラークと提携して超限定ウイスキーバレル・ジンを開発",
@@ -1036,13 +1148,6 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82Q1h5QWxwc3lvS2p2MGZKTm9oSE5ReTBGVlFXUjBMUjVEaTBJc29Wd2l4U3VWOWhGYlJCWEM4N2I0d0EyVFlYZUdLaGtidlZ6S2JJVWFxR0ZycGFVWTVSN1ZPZTVkb2NId2wycVFrbEJOYlMzY1E?oc=5",
     "source": "Man of Many",
     "date": "2026-11-13T08:00:00+00:00"
-   },
-   {
-    "title": "全国20の蒸溜所が名古屋・栄に集結！クラフトジンの祭典「ジャパンクラフトスピリッツホリデイ2026」11月29日（日）開催",
-    "originalTitle": null,
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RZDY0THJyNmJkaEhSN3FMazZuTWkxaUZmcHB6eHBuclc3ZV9wQldaX2xXYnNHYV9CZmloVl81SjVvbW9pMFl5YkRsZVdRd3pwQVN2b2hIU3lLWnBzQVFzbkxicXM5NVVRbHc?oc=5",
-    "source": "PR TIMES",
-    "date": "2026-11-10T08:00:00+00:00"
    },
    {
     "title": "本の街・神保町から“読めるお酒”を！神保町３書店が贈るクラフトジン『神保町GIN“SHOT STORY”』第５弾は瀬尾まいこさん・小原晩さん書き下ろしストーリー。数量限定で10月24日（土）から販売。",
@@ -1150,11 +1255,11 @@
     "date": "2026-08-21T13:00:54+00:00"
    },
    {
-    "title": "四国全県リリースを記念したプレミアムブレンドジン〜「四国ジン by agataJapan」〜CAMPFIREにて数量限定の特別予約プロジェクト開始",
-    "originalTitle": null,
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OX2VQRU4ybTBjZDFMYWhja1VoSFNWZUlCakhnTUNiLXpsOXdjelNuLURSUm50TXZ4TmFiVEJlVXVWRnE3SVZPUTc3SkQtZ1phRU5rR0VxWmhMbjltajBmTEJSWWVySGk1dWFv?oc=5",
-    "source": "PR TIMES",
-    "date": "2026-08-21T07:00:00+00:00"
+    "title": "六銀が日本茶に元気な夏のひねりを加えた納涼茶エディション",
+    "originalTitle": "Roku Gin gives Japanese Tea a spirited summer twist with Noryo Tea Edition",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM0paZWdOSU94TjdkbERBaTE0ZFpSeW1xQzhHNHBzc3I3WVVQeDR0cWR1bVZZbGRrUXJHODZ3eHRXSWEwLWdESWRkbTByajRmXzdsLXRYakZfM1VXMS04X3kwemhHaTRaZzN4SWVJWWVRMDFJd3lPTHB5NWhOQm9QbWwwa0twdzBrYlVkMnFBbUVuc2NZc25RZXVuTUI0Y014R0FObUNjLTFRWXQ2MHJ5dy13?oc=5",
+    "source": "L'Officiel Malaysia",
+    "date": "2026-08-20T07:00:00+00:00"
    },
    {
     "title": "福島県のクラフトジン蒸留所「naturadistill 川内村蒸溜所」とオーパークおごせによる一夜限りのスペシャルペアリングディナーを開催",
@@ -1199,18 +1304,18 @@
     "date": "2026-06-15T07:00:00+00:00"
    },
    {
-    "title": "ベン・ローモンドが第154回全英オープンに向けて特別版のジンをリリース",
-    "originalTitle": "Ben Lomond releases special edition gin for The 154th Open",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdUk5cGJkUGtxOGhuanR3R3dJTzZxZlp1dkV2bmhMZGQxUzNJOWlyOHh0ZFJsUldhODVnc0EtenJHMEVVZGJhTmtqUE5jUHAwd1I2dm51cVRQclNHZUVKYVZWZU5wTk0wZU9zMnowNXJuMWROSlJPb0Nrc0NUaHl0V0lZWHpHWnZUQ1Qyb1BxRDVKWmEtRWoxejBZMVB6cjUyTFQ1YlZ4eExSZw?oc=5",
-    "source": "Golf Business News",
-    "date": "2026-06-09T07:00:00+00:00"
-   },
-   {
     "title": "ベン ローモンド ジン、2026 オープン スペシャル エディション ジンを発売",
     "originalTitle": "Ben Lomond Gin Releases 2026 Open Special Edition Gin",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU2pVN0RHV3BSb0pVbzJpWnlhZndZUUdPbEJVdk4wTFJmM0s4ZDBnMDN0TXNxWHhBb3NGSTNrdndYZ0Q2NHRIVUlDSWNpdFJ1WmNpdnRpRGlUaWJLRXNIbDVXMlVjdFZCSWZyRTl4TWNsQlNZdlFXZ0pKVlNSY0tEZzZhaGxaWl9xUHRjdjNpdXlHdlVzcE56MTJ3?oc=5",
     "source": "The Whiskey Wash",
     "date": "2026-06-08T07:00:00+00:00"
+   },
+   {
+    "title": "セブン‐イレブンで数量限定販売！ 「HUB監修 ジン＆トニック7％」「HUB監修 レモンサワー」が5月18日より登場",
+    "originalTitle": null,
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wWkV1OEJqa3lMbmlCd1RJczNmQ3h5TXNjWGJHOE0wWkhaSUlhSG5JRmxvUlZnY3VhWWxJM0NUT1JkV0xaRkIxelRULWVHNHdxVTlaamFST0hRSmNqRzN1cmZxV003amNSWnc?oc=5",
+    "source": "AppBank",
+    "date": "2026-05-18T07:00:00+00:00"
    },
    {
     "title": "野沢温泉蒸留所3周年を記念したクラフトジン「CLASSIC DRY GIN Distiller’s Cut」を数量限定で発売",
